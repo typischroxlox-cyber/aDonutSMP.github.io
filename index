@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Minecraft Server</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 20%;
+        }
+        h1 {
+            font-size: 50px;
+        }
+        p {
+            font-size: 20px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚧 Website wird erstellt 🚧</h1>
+    <p>Unser Minecraft Server ist bald online!</p>
+</body>
+</html>
